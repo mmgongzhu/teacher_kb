@@ -1,0 +1,10 @@
+# Core RAG Components
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+ollama>=0.4.0
+streamlit>=1.30.0
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+
+# Utilities
+requests>=2.31.0
